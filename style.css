@@ -1,0 +1,131 @@
+/* =========================================================
+   HUOKAING THARA ARTICLE STYLESHEET
+========================================================= */
+
+:root {
+    --bg-main: #0b0e11;
+    --bg-card: #181a20;
+    --border-color: #2b313a;
+    --accent-gold: #f0b90b;
+    --accent-blue: #38bdf8;
+    --text-primary: #eaecef;
+    --text-secondary: #848e9c;
+}
+
+body {
+    background-color: var(--bg-main);
+    color: var(--text-primary);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    margin: 0;
+    padding: 20px;
+    line-height: 1.6;
+}
+
+.article-container {
+    max-width: 900px;
+    margin: 40px auto;
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: 16px;
+    padding: 40px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+}
+
+.article-header {
+    border-bottom: 1px solid var(--border-color);
+    padding-bottom: 25px;
+    margin-bottom: 30px;
+}
+
+.badge-tag {
+    display: inline-block;
+    background: rgba(240, 185, 11, 0.15);
+    color: var(--accent-gold);
+    padding: 6px 12px;
+    border-radius: 4px;
+    font-size: 0.8rem;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.article-header h1 {
+    font-size: 2rem;
+    margin: 0 0 10px 0;
+    color: var(--text-primary);
+}
+
+.khmer-title {
+    font-size: 1.2rem;
+    color: var(--accent-gold);
+    margin: 0 0 20px 0;
+}
+
+.meta-info {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    font-size: 0.85rem;
+    color: var(--text-secondary);
+}
+
+.content-section {
+    margin-bottom: 30px;
+}
+
+.content-section h2 {
+    font-size: 1.25rem;
+    color: var(--accent-blue);
+    border-left: 3px solid var(--accent-blue);
+    padding-left: 12px;
+    margin-bottom: 12px;
+}
+
+.content-section p {
+    color: var(--text-primary);
+    margin-bottom: 10px;
+}
+
+.khmer-text {
+    font-size: 0.95rem;
+    color: var(--text-secondary);
+    font-style: italic;
+}
+
+.benefit-list {
+    list-style: disc;
+    padding-left: 20px;
+    color: var(--text-primary);
+}
+
+.benefit-list li {
+    margin-bottom: 8px;
+}
+
+.article-footer {
+    display: flex;
+    gap: 15px;
+    border-top: 1px solid var(--border-color);
+    padding-top: 25px;
+    margin-top: 30px;
+}
+
+.btn-action, .btn-secondary {
+    background: var(--accent-gold);
+    color: var(--bg-main);
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 0.9rem;
+    transition: opacity 0.2s ease;
+}
+
+.btn-secondary {
+    background: var(--border-color);
+    color: var(--text-primary);
+}
+
+.btn-action:hover, .btn-secondary:hover {
+    opacity: 0.85;
+}
